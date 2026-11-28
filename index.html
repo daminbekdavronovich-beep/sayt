@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Ashurov Daminbek — shaxsiy portfolio">
+<title>Ashurov Daminbek | Portfolio</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2e;--muted:#aab5cc;--text:#f4f7ff;--accent:#65d6c4;--line:#26334e}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0,#1b3150 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.65 system-ui, sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1080px,92%);margin:auto}
+header{padding:24px 0;border-bottom:1px solid var(--line)}nav{display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{font-weight:800}.links{display:flex;gap:20px;color:var(--muted);font-size:14px}
+.hero{padding:80px 0 65px;display:grid;grid-template-columns:1.5fr .8fr;gap:40px;align-items:center}.eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(42px,7vw,72px);line-height:1.05;margin:14px 0 20px;letter-spacing:-2px}.lead{color:var(--muted);font-size:18px;max-width:650px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:12px 18px;border-radius:12px;background:var(--accent);color:#07131b;font-weight:800}.btn.alt{background:transparent;color:var(--text);border:1px solid var(--line)}
+.profile{min-height:280px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(145deg,#1c2b43,#11192a);display:grid;place-items:center;text-align:center;padding:24px}.initial{width:116px;height:116px;border-radius:50%;display:grid;place-items:center;background:#203e50;border:2px solid var(--accent);font-size:38px;font-weight:800;color:var(--accent);margin:auto}
+section{padding:34px 0}h2{font-size:28px;margin:0 0 18px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}.card h3{margin:0 0 8px}.tags{display:flex;gap:8px;flex-wrap:wrap}.tag{border:1px solid var(--line);border-radius:99px;padding:6px 11px;color:var(--muted);font-size:13px}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:25px 0;color:var(--muted);font-size:14px}
+@media(max-width:720px){.hero{grid-template-columns:1fr;padding:55px 0 35px}.grid{grid-template-columns:1fr}.links{gap:10px;flex-wrap:wrap;justify-content:flex-end}.profile{min-height:220px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="#">AD<span style="color:var(--accent)">.</span></a><div class="links"><a href="#about">Men haqimda</a><a href="#skills">Ko‘nikmalar</a><a href="#projects">Loyihalar</a><a href="#contact">Aloqa</a></div></nav></div></header>
+<main class="wrap">
+<section class="hero"><div><div class="eyebrow">Shaxsiy portfolio</div><h1>Ashurov<br>Daminbek</h1><p class="lead">Kompyuter injiniringi yo‘nalishiga qiziqaman. Python, veb-texnologiyalar, GIS va sun’iy intellekt asosida amaliy loyihalar yaratishga intilaman.</p><div class="actions"><a class="btn" href="#projects">Loyihalarni ko‘rish</a><a class="btn alt" href="#contact">Bog‘lanish</a></div></div><div class="profile"><div><div class="initial">AD</div><h3>Ashurov Daminbek</h3><div class="muted">Computer Engineering</div></div></div></section>
+<section id="about"><h2>Men haqimda</h2><div class="card"><p class="muted">Qarshi davlat texnika universiteti, Raqamli texnologiyalar va sun’iy intellekt fakulteti, Kompyuter injiniringi yo‘nalishi bilan bog‘liq bilim va tajribalarimni rivojlantirib boraman. Texnologiyalar orqali kundalik muammolarga qulay yechimlar yaratish meni qiziqtiradi.</p><p class="muted">Talabalar turar joyida sardorlik faoliyatida qatnashganman va keyinchalik Talabalar turar joyi sardorlar kengashi raisi vazifasini bajarganman.</p></div></section>
+<section id="skills"><h2>Ko‘nikmalar</h2><div class="card tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">Telegram bot</span><span class="tag">GIS</span><span class="tag">Sun’iy intellekt</span><span class="tag">Windows sozlash</span><span class="tag">HTML / CSS</span></div></section>
+<section id="projects"><h2>Loyihalar va qiziqishlar</h2><div class="grid"><article class="card"><h3>Python dasturlash</h3><p class="muted">Avtomatlashtirish va amaliy dasturiy yechimlar.</p></article><article class="card"><h3>Streamlit platformalari</h3><p class="muted">Ma’lumotlarni ko‘rsatish va boshqarish uchun veb-ilovalar.</p></article><article class="card"><h3>GIS va sun’iy intellekt</h3><p class="muted">Geografik ma’lumotlar hamda AI texnologiyalarini o‘rganish.</p></article></div></section>
+<section id="contact"><h2>Aloqa</h2><div class="card"><p class="muted">Hamkorlik va takliflar uchun ijtimoiy tarmoqlar orqali bog‘lanishingiz mumkin.</p><p><b>Instagram:</b> <a style="color:var(--accent)" href="https://instagram.com/_dam1nbek_" target="_blank" rel="noreferrer">@_dam1nbek_</a></p><p><b>Telegram:</b> <a style="color:var(--accent)" href="https://t.me/daminbek_davronovich" target="_blank" rel="noreferrer">@daminbek_davronovich</a></p></div></section>
+</main><footer><div class="wrap">© <span id="year"></span> Ashurov Daminbek. Barcha huquqlar himoyalangan.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body></html>
